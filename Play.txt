@@ -1,0 +1,52 @@
+HALFLIGHT    /    Solara after sunset     /     2.0
+
+Unzip the folder, then open Halflight.exe. No installer or engine needed.
+For 64-bit Windows with an OpenGL 3.3 capable GPU and a keyboard and mouse.
+This independent build is unsigned. Windows may show an unknown publisher notice.
+
+Contains flashing lights, simulated heights, explosions and camera shake.
+Press M to mute. F11 toggles full screen. Esc pauses or resumes.
+While paused, R retries the current phase and Q returns to the title.
+Press Enter for the story, to skip a story scene, or to retry after a loss.
+On the title screen, press 1, 2 or 3 to jump straight to that phase.
+The checkpoints last for the current session. Closing the game resets your run.
+
+01   MOON MARKET
+WASD moves Ejae. Hold Shift to sprint or Ctrl to walk. Space jumps.
+Left click or F kicks and punches through crowds and wooden barriers.
+The mouse turns your view. W follows it. C centers your view along the route.
+Start at the south exit. Reach the gold circle in the center of the fair.
+The camera then turns right with the path. Follow the blue lights east to P.
+On the map, the white dot is Ejae and red is the demon. If the demon lines up
+a blast, use a bench or fallen gondola to break its sightline or dodge the impact.
+Reach the bike just beyond the parking arch.
+
+02   RAIL DISTRICT
+Hold W to accelerate. S brakes, then reverses. A and D steer. Shift drifts.
+Look with the mouse or hold R to check behind you. C centers the camera.
+The bar under the speedometer shows how far ahead of the demon you are.
+When a car is thrown, move the cyan dot outside the marked red zone.
+The yellow striped ramps let you jump traffic. At the crossing, line up on
+the right, hold W and press Space when prompted. Stay lined up until launch.
+
+03   SKY BRIDGE
+Nagi takes off automatically. At 15 m, Tab unlocks Ejae's gunner mode.
+Move the mouse to steer and pitch the cloud. Hold right click and move the
+mouse to look around independently, then release to face your heading.
+W speeds up, S reverses, A/D strafe. Space climbs, Ctrl descends, Shift
+brakes to a hover. Q/E bank into turns even during free look. Hold one
+for about half a second to turn a quarter circle. C levels the view.
+Fly around buildings, above the roofs or through the street grid.
+Floating red X signs are lethal. The cloud keeps cruising in gunner mode
+unless you brake to a hover before switching. Watch for hazard warnings.
+
+As Ejae, aim with the mouse. Hold left click for rapid bolts, hold and release
+right click for a charged fireball, Q for a shockwave and E for lightning.
+Chain hits for bonus damage. A single enemy hit ends the attempt. When a
+warning appears, press Tab to pilot, then move sideways or change altitude
+until CLEAR appears. Stay away from the marked spot until the attack lands.
+Switch back to Ejae to finish the fight.
+
+Based on the original game brief supplied by the creator.
+Made with Blender and Godot. Original instrumental score generated with Sound.
+See the included license notices for engine components and fonts.
